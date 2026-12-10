@@ -1,0 +1,14 @@
+{
+  "name": "eligible",
+  "description": "Le plugin eligible : documents officiels, profil, recherche d'aides et demandes, pour les particuliers en France.",
+  "owner": {
+    "name": "Sylvain Reynaud"
+  },
+  "plugins": [
+    {
+      "name": "eligible",
+      "source": "./",
+      "description": "Rassemble vos documents officiels, établit votre profil administratif, trouve les aides auxquelles vous avez droit et prépare vos demandes."
+    }
+  ]
+}

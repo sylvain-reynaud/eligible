@@ -1,0 +1,22 @@
+{
+  "name": "eligible",
+  "version": "0.1.0",
+  "description": "Aide un particulier en France à rassembler ses documents officiels, établir son profil administratif, trouver les aides auxquelles il a droit et préparer ses demandes, avec Claude in Chrome et un stockage Proton Drive.",
+  "author": {
+    "name": "Sylvain Reynaud"
+  },
+  "homepage": "https://github.com/sylvain-reynaud/eligible",
+  "repository": "https://github.com/sylvain-reynaud/eligible",
+  "license": "MIT",
+  "keywords": [
+    "aides",
+    "aides-sociales",
+    "administratif",
+    "france",
+    "eligibilite",
+    "prime-activite",
+    "documents-officiels",
+    "claude-in-chrome",
+    "proton-drive"
+  ]
+}

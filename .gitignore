@@ -1,0 +1,12 @@
+# Données de l'utilisateur
+coffre/
+perso/
+
+# Lien local vers skills/ et réglages Claude Code
+.claude/
+
+# Fichiers temporaires
+.DS_Store
+*.swp
+*.swo
+*~
